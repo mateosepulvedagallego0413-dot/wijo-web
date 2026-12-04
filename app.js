@@ -2,7 +2,7 @@
 // CONFIGURACIÓN DE SUPABASE (reemplaza SUPABASE_ANON_KEY por la de tu proyecto)
 // =========================================================================
 const SUPABASE_URL = "https://zhjfsyowaoeahdlipdee.supabase.co";
-const SUPABASE_ANON_KEY = "TU_SUPABASE_ANON_KEY";
+const SUPABASE_ANON_KEY = "sb_publishable_xuSOAuAY-YuJiiBC-cGHRA_l_mIQeze";
 const BUCKET_PRODUCTOS = "productos";
 
 // Bloqueo de login: 4 errores -> 30 segundos
